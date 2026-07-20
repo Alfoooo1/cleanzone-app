@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CleanZonePerugia
+</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+<style>
+
+*{
+box-sizing:border-box;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+
+
+body{
+
+margin:0;
+background:#f5f7f5;
+color:#1b4332;
+
+}
+
+
+
+.header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:25px 20px;
+
+}
+
+
+
+.brand{
+
+display:flex;
+align-items:center;
+
+}
+
+
+.brand img{
+
+width:45px;
+height:45px;
+object-fit:contain;
+margin-right:10px;
+
+}
+
+
+
+.container{
+
+padding:0 20px 110px;
+
+}
+
+
+
+h1{
+
+font-size:32px;
+margin:10px 0 5px;
+
+}
+
+
+
+.subtitle{
+
+color:#666;
+font-size:16px;
+
+}
+
+
+
+/* CARD PRINCIPALE */
+
+
+.main-card{
+
+margin-top:25px;
+
+background:#2d6a4f;
+
+color:white;
+
+border-radius:32px;
+
+padding:25px;
+
+box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+animation:salita .7s ease;
+
+}
+
+
+
+.main-card h2{
+
+margin:0;
+font-size:24px;
+
+}
+
+
+
+.main-card p{
+
+opacity:.9;
+
+}
+
+
+
+.stats{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-top:20px;
+
+}
+
+
+
+.stat{
+
+background:rgba(255,255,255,.15);
+
+border-radius:20px;
+
+padding:15px;
+
+text-align:center;
+
+width:30%;
+
+}
+
+
+
+.stat b{
+
+font-size:20px;
+
+display:block;
+
+}
+
+
+
+
+/* AZIONI */
+
+
+.title{
+
+margin-top:30px;
+
+font-size:22px;
+
+}
+
+
+
+.actions{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:15px;
+
+margin-top:15px;
+
+}
+
+
+
+.action-card{
+
+background:white;
+
+border-radius:25px;
+
+padding:20px;
+
+text-decoration:none;
+
+color:#1b4332;
+
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+transition:.2s;
+
+}
+
+
+
+.action-card:active{
+
+transform:scale(.96);
+
+background:#e9f5ee;
+
+}
+
+
+
+.action-card i{
+
+font-size:28px;
+
+color:#2d6a4f;
+
+margin-bottom:10px;
+
+}
+
+
+
+.action-card h3{
+
+margin:0;
+
+font-size:17px;
+
+}
+
+
+
+.action-card p{
+
+font-size:13px;
+
+color:#777;
+
+}
+
+
+
+
+/* RACCOLTA */
+
+
+.event{
+
+background:white;
+
+border-radius:30px;
+
+padding:22px;
+
+margin-top:20px;
+
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+.event i{
+
+color:#2d6a4f;
+
+font-size:25px;
+
+}
+
+
+
+.event h2{
+
+display:inline;
+
+margin-left:10px;
+
+}
+
+
+
+
+
+/* NAVBAR */
+
+
+.navbar{
+
+position:fixed;
+
+bottom:15px;
+
+left:15px;
+
+right:15px;
+
+background:rgba(255,255,255,.75);
+
+backdrop-filter:blur(20px);
+
+border-radius:28px;
+
+display:flex;
+
+justify-content:space-around;
+
+padding:12px 5px;
+
+box-shadow:0 8px 30px rgba(0,0,0,.15);
+
+}
+
+
+
+.nav-item{
+
+text-decoration:none;
+
+text-align:center;
+
+font-size:11px;
+
+color:#777;
+
+}
+
+
+
+.nav-item i{
+
+display:block;
+
+font-size:22px;
+
+margin-bottom:5px;
+
+}
+
+
+
+.active{
+
+color:#2d6a4f;
+
+}
+
+
+
+
+@keyframes salita{
+
+from{
+
+opacity:0;
+
+transform:translateY(35px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<div class="header">
+
+
+<div class="brand">
+
+<img src="../images/logo.png">
+
+<h2>CleanZone</h2>
+
+</div>
+
+
+<i class="fa-solid fa-leaf"></i>
+
+
+</div>
+
+
+
+
+
+<div class="container">
+
+
+<h1>
+
+Ciao Volontario 🌱
+
+</h1>
+
+
+<p class="subtitle">
+
+Pronto a rendere più pulito il territorio?
+
+</p>
+
+
+
+
+
+
+<div class="main-card">
+
+
+<h2>
+
+Insieme per l'ambiente
+
+</h2>
+
+
+<p>
+
+Ogni raccolta è un passo verso un territorio migliore.
+
+</p>
+
+
+
+<div class="stats">
+
+
+<div class="stat">
+
+<b>700+</b>
+
+Kg raccolti
+
+</div>
+
+
+<div class="stat">
+
+<b>35</b>
+
+Raccolte
+
+</div>
+
+
+<div class="stat">
+
+<b>4</b>
+
+Zone
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<h2 class="title">
+
+Cosa vuoi fare?
+
+</h2>
+
+
+
+
+<div class="actions">
+
+
+
+<a href="map.html" class="action-card">
+
+<i class="fa-solid fa-map"></i>
+
+<h3>Mappa</h3>
+
+<p>Scopri le zone CleanZone</p>
+
+</a>
+
+
+
+
+<a href="report.html" class="action-card">
+
+<i class="fa-solid fa-camera"></i>
+
+<h3>Segnala</h3>
+
+<p>Segnala una zona da pulire</p>
+
+</a>
+
+
+
+
+<a href="social.html" class="action-card">
+
+<i class="fa-solid fa-users"></i>
+
+<h3>Community</h3>
+
+<p>Seguici e partecipa</p>
+
+</a>
+
+
+
+
+<a href="profile.html" class="action-card">
+
+<i class="fa-solid fa-user"></i>
+
+<h3>Profilo</h3>
+
+<p>I tuoi progressi</p>
+
+</a>
+
+
+
+</div>
+
+
+
+
+
+
+<div class="event">
+
+
+<i class="fa-solid fa-calendar"></i>
+
+
+<h2>
+
+Prossima raccolta
+
+</h2>
+
+
+<p>
+
+📍 Torgiano
+
+<br>
+
+🕘 Sabato ore 9:30
+
+</p>
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+<div class="navbar">
+
+
+<a href="home.html" class="nav-item active">
+
+<i class="fa-solid fa-house"></i>
+
+Home
+
+</a>
+
+
+<a href="map.html" class="nav-item">
+
+<i class="fa-solid fa-map"></i>
+
+Mappa
+
+</a>
+
+
+<a href="report.html" class="nav-item">
+
+<i class="fa-solid fa-camera"></i>
+
+Segnala
+
+</a>
+
+
+<a href="social.html" class="nav-item">
+
+<i class="fa-solid fa-users"></i>
+
+Social
+
+</a>
+
+
+<a href="profile.html" class="nav-item">
+
+<i class="fa-solid fa-user"></i>
+
+Profilo
+
+</a>
+
+
+</div>
+
+
+
+</body>
+
+</html>
