@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Profilo CleanZone</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+<style>
+
+*{
+    box-sizing:border-box;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+
+
+body{
+
+    margin:0;
+    background:#f5f7f5;
+    color:#1b4332;
+
+}
+
+
+/* HEADER */
+
+.header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 20px;
+
+}
+
+
+.brand{
+
+    display:flex;
+    align-items:center;
+
+}
+
+
+.brand img{
+
+    width:45px;
+    margin-right:10px;
+
+}
+
+
+.brand h2{
+
+    margin:0;
+
+}
+
+
+
+/* CONTENUTO */
+
+.container{
+
+    padding:0 20px 110px;
+
+}
+
+
+
+/* PROFILO */
+
+.profile-card{
+
+    background:white;
+    border-radius:30px;
+    padding:25px;
+    text-align:center;
+
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+
+    animation:entrata .8s ease;
+
+}
+
+
+
+.avatar-container{
+
+    position:relative;
+    width:110px;
+    height:110px;
+    margin:auto;
+
+}
+
+
+
+.avatar{
+
+    width:110px;
+    height:110px;
+
+    border-radius:50%;
+
+    background:#2d6a4f;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    font-size:40px;
+
+    overflow:hidden;
+
+}
+
+
+
+.avatar img{
+
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+}
+
+
+
+.camera{
+
+    position:absolute;
+
+    bottom:0;
+    right:0;
+
+    background:white;
+
+    width:35px;
+    height:35px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#2d6a4f;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+
+}
+
+
+
+input[type="file"]{
+
+    display:none;
+
+}
+
+
+
+h1{
+
+    margin:15px 0 5px;
+
+    font-size:28px;
+
+}
+
+
+
+.level{
+
+    color:#2d6a4f;
+    font-weight:600;
+
+}
+
+
+
+/* PUNTI */
+
+.points-card{
+
+    background:#2d6a4f;
+
+    color:white;
+
+}
+
+
+
+.points-number{
+
+    font-size:40px;
+
+    font-weight:bold;
+
+}
+
+
+
+.progress{
+
+    height:10px;
+
+    background:rgba(255,255,255,.3);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+
+
+.progress-bar{
+
+    width:0%;
+
+    height:100%;
+
+    background:white;
+
+}
+
+
+
+
+
+/* STATISTICHE */
+
+
+.stats{
+
+    display:flex;
+    gap:12px;
+
+}
+
+
+.stat{
+
+    flex:1;
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:18px 8px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.06);
+
+}
+
+
+
+.stat i{
+
+    color:#2d6a4f;
+
+    font-size:24px;
+
+}
+
+
+
+.stat h2{
+
+    margin:10px 0 0;
+
+}
+
+
+
+
+
+/* BADGE */
+
+
+.badges{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+
+
+.badge{
+
+    flex:1;
+
+    background:#e5e5e5;
+
+    color:#999;
+
+    border-radius:22px;
+
+    padding:18px 5px;
+
+    text-align:center;
+
+}
+
+
+
+.badge i{
+
+    font-size:28px;
+
+}
+
+
+
+.badge.unlocked{
+
+    background:#e9f5ee;
+
+    color:#2d6a4f;
+
+    box-shadow:0 0 18px rgba(45,106,79,.35);
+
+}
+
+
+
+
+
+/* NAVBAR */
+
+
+.navbar{
+
+    position:fixed;
+
+    bottom:15px;
+
+    left:15px;
+
+    right:15px;
+
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:28px;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    padding:12px 5px;
+
+    box-shadow:0 8px 30px rgba(0,0,0,.15);
+
+}
+
+
+
+.nav-item{
+
+    text-align:center;
+
+    color:#777;
+
+    font-size:11px;
+
+}
+
+
+
+.nav-item i{
+
+    display:block;
+
+    font-size:22px;
+
+    margin-bottom:5px;
+
+}
+
+
+
+.active{
+
+    color:#2d6a4f;
+
+}
+
+
+
+/* ANIMAZIONE */
+
+
+@keyframes entrata{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+<div class="header">
+
+
+<div class="brand">
+
+<img src="../images/logo.png">
+
+<h2>CleanZone</h2>
+
+</div>
+
+
+<i class="fa-solid fa-gear"></i>
+
+
+</div>
+
+
+
+
+
+<div class="container">
+
+
+
+<div class="profile-card">
+
+
+
+<div class="avatar-container">
+
+
+<label for="upload">
+
+
+<div class="avatar" id="avatar">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+
+<div class="camera">
+
+<i class="fa-solid fa-camera"></i>
+
+</div>
+
+
+</label>
+
+
+
+<input type="file" id="upload" accept="image/*">
+
+
+
+</div>
+
+
+
+
+<h1>
+
+Nome Utente
+
+</h1>
+
+
+<p class="level">
+
+Volontario
+
+</p>
+
+
+
+</div>
+
+
+
+
+
+<div class="profile-card points-card">
+
+
+<h2>
+
+Punti CleanZone
+
+</h2>
+
+
+<div class="points-number">
+
+0
+
+</div>
+
+
+<p>
+
+Punti raccolti
+
+</p>
+
+
+
+<div class="progress">
+
+<div class="progress-bar"></div>
+
+</div>
+
+
+<p>
+
+Prossimo livello: Eco Explorer
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="stats">
+
+
+<div class="stat">
+
+<i class="fa-solid fa-hand"></i>
+
+<h2>0</h2>
+
+<p>Raccolte</p>
+
+</div>
+
+
+<div class="stat">
+
+<i class="fa-solid fa-recycle"></i>
+
+<h2>0</h2>
+
+<p>Kg</p>
+
+</div>
+
+
+<div class="stat">
+
+<i class="fa-solid fa-location-dot"></i>
+
+<h2>0</h2>
+
+<p>Segnalazioni</p>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="profile-card">
+
+
+<h2>
+
+Badge
+
+</h2>
+
+
+<div class="badges">
+
+
+
+<div class="badge">
+
+<i class="fa-solid fa-seedling"></i>
+
+<p>
+
+Primo Passo
+
+</p>
+
+</div>
+
+
+
+
+<div class="badge">
+
+<i class="fa-solid fa-hand"></i>
+
+<p>
+
+Volontario
+
+</p>
+
+</div>
+
+
+
+
+<div class="badge">
+
+<i class="fa-solid fa-trophy"></i>
+
+<p>
+
+Eco Hero
+
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="navbar">
+
+
+<a href="home.html" class="nav-item">
+
+<i class="fa-solid fa-house"></i>
+
+Home
+
+</a>
+
+
+<a href="map.html" class="nav-item">
+
+<i class="fa-solid fa-map"></i>
+
+Mappa
+
+</a>
+
+
+<a href="report.html" class="nav-item">
+
+<i class="fa-solid fa-camera"></i>
+
+Segnala
+
+</a>
+
+
+<a href="social.html" class="nav-item">
+
+<i class="fa-solid fa-users"></i>
+
+Social
+
+</a>
+
+
+<a href="profile.html" class="nav-item active">
+
+<i class="fa-solid fa-user"></i>
+
+Profilo
+
+</a>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script>
+
+
+const upload = document.getElementById("upload");
+
+const avatar = document.getElementById("avatar");
+
+
+
+upload.addEventListener("change", function(){
+
+
+const file = this.files[0];
+
+
+if(file){
+
+
+const reader = new FileReader();
+
+
+reader.onload = function(e){
+
+
+avatar.innerHTML = `<img src="${e.target.result}">`;
+
+
+}
+
+
+reader.readAsDataURL(file);
+
+
+}
+
+
+});
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
